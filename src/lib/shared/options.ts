@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const MODES = ["rephrase", "correct", "shorten", "clarify", "translate"] as const;
 export const STYLES = ["natural", "professional", "formal", "friendly", "academic", "medical", "simple", "message", "email"] as const;
-export const LANGUAGES = ["preserve", "msa", "egyptian", "english"] as const;
+export const LANGUAGES = ["preserve", "msa", "egyptian", "english", "clinic"] as const;
 export const TARGET_LANGUAGES = ["msa", "egyptian", "english"] as const;
 export const SPELLINGS = ["any", "british", "american"] as const;
 export const LENGTHS = ["shorter", "similar", "detailed"] as const;
@@ -83,6 +83,11 @@ export const requestSchema = z
   .strict();
 
 export type RephraseRequest = z.infer<typeof requestSchema>;
+
+/** "Clinic Rephrase": structured English clinical note, Same Gemini API, dedicated prompt. */
+export function isClinic(o: Pick<RewriteOptions, "mode" | "language">): boolean {
+  return o.language === "clinic" && o.mode !== "translate";
+}
 
 /** Code-point length — what users perceive as characters for Arabic & English. */
 export function charLength(s: string): number {

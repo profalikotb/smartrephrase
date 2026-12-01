@@ -10,7 +10,7 @@ export const en = {
 
   mode: { label: "Mode", rephrase: "Rephrase", correct: "Correct only", shorten: "Shorten", clarify: "Clarify", translate: "Translate" },
   style: { label: "Style", natural: "Natural", professional: "Professional", formal: "Formal", friendly: "Friendly", academic: "Academic", medical: "Medical", simple: "Simple & easy", message: "Message / WhatsApp", email: "Email" },
-  language: { label: "Output language", preserve: "No translation", msa: "Modern Standard Arabic", egyptian: "Egyptian Arabic", english: "English" },
+  language: { label: "Output language", preserve: "No translation", msa: "Modern Standard Arabic", egyptian: "Egyptian Arabic", english: "English", clinic: "Clinic Rephrase" },
   target: { label: "Translate to", msa: "Modern Standard Arabic", egyptian: "Egyptian Arabic", english: "English" },
   spelling: { label: "English spelling", any: "Either", british: "British", american: "American" },
   length: { label: "Length", shorter: "Shorter", similar: "Similar", detailed: "More detailed" },

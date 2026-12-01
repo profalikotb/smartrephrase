@@ -12,7 +12,7 @@ export const ar: Dict = {
 
   mode: { label: "الوضع", rephrase: "إعادة صياغة", correct: "تصحيح فقط", shorten: "اختصار", clarify: "توضيح", translate: "ترجمة" },
   style: { label: "الأسلوب", natural: "طبيعي", professional: "مهني", formal: "رسمي", friendly: "ودّي", academic: "أكاديمي", medical: "طبي", simple: "بسيط وسهل", message: "رسالة / واتساب", email: "بريد إلكتروني" },
-  language: { label: "لغة الناتج", preserve: "دون ترجمة", msa: "العربية الفصحى", egyptian: "العامية المصرية", english: "الإنجليزية" },
+  language: { label: "لغة الناتج", preserve: "دون ترجمة", msa: "العربية الفصحى", egyptian: "العامية المصرية", english: "الإنجليزية", clinic: "صياغة سريرية (Clinic Rephrase)" },
   target: { label: "الترجمة إلى", msa: "العربية الفصحى", egyptian: "العامية المصرية", english: "الإنجليزية" },
   spelling: { label: "التهجئة الإنجليزية", any: "أيّهما", british: "بريطانية", american: "أمريكية" },
   length: { label: "الطول", shorter: "أقصر", similar: "مماثل", detailed: "أكثر تفصيلًا" },

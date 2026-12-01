@@ -13,8 +13,13 @@ export interface FidelityIssue {
 
 const NUM_RE = /\d+(?:[.,:/]\d+)*(?:\s?%)?/g;
 
+/** English count words ("three cages" ≡ "3 cages"). "one" is excluded: too often a pronoun. */
+const WORD_NUM: Record<string, string> = { two: "2", three: "3", four: "4", five: "5", six: "6", seven: "7", eight: "8", nine: "9", ten: "10", eleven: "11", twelve: "12" };
+const WORD_NUM_RE = new RegExp(`\\b(?:${Object.keys(WORD_NUM).join("|")})\\b`, "gi");
+
 function numbers(s: string): string[] {
-  return (normalizeDigits(s).match(NUM_RE) ?? []).map((n) => n.replace(/\s/g, "").replace(/,(?=\d{3}\b)/g, ""));
+  const withWords = normalizeDigits(s).replace(WORD_NUM_RE, (w) => WORD_NUM[w.toLowerCase()]!);
+  return (withWords.match(NUM_RE) ?? []).map((n) => n.replace(/\s/g, "").replace(/,(?=\d{3}\b)/g, ""));
 }
 
 function multiset(list: string[]): Map<string, number> {
