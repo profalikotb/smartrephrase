@@ -29,7 +29,7 @@ function advancedCount(o: RewriteOptions): number {
 }
 
 function englishOut(o: RewriteOptions): boolean {
-  return o.mode === "translate" ? o.targetLanguage === "english" : o.language === "english" || o.language === "preserve";
+  return o.mode === "translate" ? o.targetLanguage === "english" : o.language === "english" || o.language === "preserve" || o.language === "clinic";
 }
 
 /** Text fields + toggle shared by the desktop "More options" panel and the mobile sheet. */
